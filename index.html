@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prateek Sharma - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: white;
+            padding: 40px;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+        }
+        
+        header {
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 32px;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info span {
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 {
+            font-size: 18px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .summary {
+            text-align: justify;
+            line-height: 1.7;
+            color: #444;
+        }
+        
+        .education-item, .experience-item, .project-item {
+            margin-bottom: 18px;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .item-title {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 15px;
+        }
+        
+        .item-subtitle {
+            color: #555;
+            font-size: 14px;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        
+        .item-date {
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        
+        li {
+            margin-bottom: 6px;
+            color: #444;
+            font-size: 14px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            gap: 10px;
+        }
+        
+        .skill-item {
+            font-size: 14px;
+        }
+        
+        .skill-label {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .leadership-item {
+            margin-bottom: 15px;
+        }
+        
+        .leadership-title {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 15px;
+        }
+        
+        .leadership-org {
+            color: #555;
+            font-size: 14px;
+            font-style: italic;
+        }
+        
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            .container {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prateek Sharma</h1>
+            <div class="contact-info">
+                <span>📍 158 B Sangam nagar near yog mandir Indore, Madhya Pradesh</span>
+                <span>✉️ pratiksharma2807@gmail.com</span>
+                <span>📞 +91 8273723090</span>
+                <span><a href="https://pratiktech28.github.io/bike_driving-_3d/" target="_blank">🌐 Portfolio</a></span>
+                <span><a href="https://www.linkedin.com/in/prateeksharma2807" target="_blank">💼 LinkedIn</a></span>
+                <span><a href="https://twitter.com/ipratik_sharma" target="_blank">🐦 Twitter</a></span>
+                <span><a href="https://github.com/pratiktech28" target="_blank">💻 GitHub</a></span>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>Summary</h2>
+            <div class="summary">
+                Computer Science student specializing in Artificial Intelligence and Machine Learning. Currently building a strong foundation in Python, C++, Java, and Data Structures & Algorithms. Passionate about technology and coding, with a focus on exploring real-world applications of AI/ML through hands-on projects and continuous learning. Actively working on improving programming skills and building a strong technical profile for future internships and opportunities in the field of AI/ML. Dedicated to innovation and creating impactful solutions through technology.
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Chameli Devi Group of Institutions</div>
+                        <div class="item-subtitle">Bachelor of Technology - BTech, CSE AIML</div>
+                    </div>
+                    <div class="item-date">2025 – 2029</div>
+                </div>
+                <div style="font-size: 14px; color: #555; margin-top: 5px;">
+                    ◦ Coursework: Computer Architecture, DBMS, Java, C++, Algorithms, Data Structures, Python, Artificial Intelligence, Machine Learning
+                </div>
+            </div>
+            <div class="education-item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Rajiv Gandhi Prodyogiki Vishwavidyalaya</div>
+                        <div class="item-subtitle">Bachelor of Technology - BTech, CSE AIML</div>
+                    </div>
+                    <div class="item-date">July 2025 – December 2029</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <span class="skill-label">Programming Languages:</span> C++, Java, Python, JavaScript, HTML, CSS
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">Frameworks & Libraries:</span> React.js, Node.js
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">Technologies & Tools:</span> Git, GitHub, MySQL, VS Code
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">AI & Machine Learning:</span> Machine Learning, Natural Language Processing, Computer Vision, Deep Learning
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">Design & Others:</span> Canva, RESTful APIs, Responsive Design, Problem Solving, Data Structures & Algorithms
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Featured Projects</h2>
+            
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">3D Bike Driving Simulation</div>
+                    <div class="item-date">2025</div>
+                </div>
+                <div class="item-subtitle"><a href="https://pratiktech28.github.io/bike_driving-_3d/" target="_blank">Live Demo</a></div>
+                <ul>
+                    <li>Developed interactive 3D bike driving simulation using Three.js and WebGL for realistic graphics rendering</li>
+                    <li>Implemented physics-based movement controls and collision detection for immersive gameplay experience</li>
+                    <li>Optimized performance for smooth 60 FPS rendering across multiple devices and browsers</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">AI Restaurant Web Architect</div>
+                    <div class="item-date">2025</div>
+                </div>
+                <div class="item-subtitle"><a href="https://github.com/pratiktech28/AI-Restaurant-Web-Architect.git" target="_blank">GitHub Repository</a></div>
+                <ul>
+                    <li>Built AI-powered restaurant website builder using modern web technologies and machine learning algorithms</li>
+                    <li>Integrated intelligent design suggestions and automated content generation for restaurant businesses</li>
+                    <li>Developed responsive user interface with real-time preview and customization capabilities</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">Vocal Compute AI</div>
+                    <div class="item-date">2025</div>
+                </div>
+                <div class="item-subtitle"><a href="https://github.com/pratiktech28/Vocal-computeAI.git" target="_blank">GitHub Repository</a></div>
+                <ul>
+                    <li>Created voice-controlled AI assistant leveraging speech recognition and natural language processing</li>
+                    <li>Implemented real-time voice command processing for computational tasks and information retrieval</li>
+                    <li>Integrated text-to-speech functionality for interactive conversational AI experience</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">3D Car Racing Game</div>
+                    <div class="item-date">2024</div>
+                </div>
+                <div class="item-subtitle"><a href="https://github.com/pratiktech28/car_racing.git" target="_blank">GitHub Repository</a></div>
+                <ul>
+                    <li>Developed engaging 3D car racing game with realistic physics and dynamic obstacle generation</li>
+                    <li>Implemented scoring system, speed mechanics, and collision detection for competitive gameplay</li>
+                    <li>Designed responsive controls and optimized rendering for smooth performance across platforms</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Professional Experience</h2>
+            <div class="experience-item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Python Programming</div>
+                        <div class="item-subtitle">Programming Language</div>
+                    </div>
+                    <div class="item-date">May 2025 – Present (7 months)</div>
+                </div>
+                <div style="font-size: 14px; color: #555; margin-top: 5px;">Indore, Madhya Pradesh, India</div>
+                <ul>
+                    <li>Actively developing proficiency in Python for AI/ML applications and data analysis</li>
+                    <li>Building projects focused on machine learning algorithms and automation solutions</li>
+                    <li>Practicing problem-solving and algorithmic thinking through coding challenges</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Leadership & Extracurricular Activities</h2>
+            <div class="leadership-item">
+                <div class="leadership-title">Student Programming & Development</div>
+                <div class="leadership-org">Active Member - Technical Community</div>
+                <ul>
+                    <li>Actively participating in coding competitions and hackathons to enhance problem-solving skills</li>
+                    <li>Contributing to open-source projects and collaborative development initiatives</li>
+                </ul>
+            </div>
+            <div class="leadership-item">
+                <div class="leadership-title">AI/ML Enthusiast</div>
+                <div class="leadership-org">Self-Learning & Project Development</div>
+                <ul>
+                    <li>Continuously exploring latest trends in artificial intelligence and machine learning technologies</li>
+                    <li>Building portfolio of AI-driven projects demonstrating practical application of learned concepts</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
